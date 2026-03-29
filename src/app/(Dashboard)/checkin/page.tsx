@@ -5,10 +5,6 @@ import { Roboto } from "next/font/google";
 import { useLogout } from "@/shared/hooks/useLogout";
 import {
   Search,
-  UserCheck,
-  Clock,
-  MoreHorizontal,
-  Filter,
   LogOut,
   CalendarCheck,
   X,
